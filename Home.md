@@ -1,16 +1,16 @@
 Guia base de datos
 
-1. instalar paquetes mysql
+1. instalar paquetes de MySQL Estos paquetes son básicos para la creación de un enlace de comunicación con una base de datos.
 
 apt-get install python-mysqldb
 
-sudo pip install requests
+sudo pip install requests //El comando pip es un una forma fácil y reducida para pedir los paquetes de Python, necesarios para la creación del programa que se encargará del control de los GPIO
 
 sudo pip install pymysql
 
 sudo apt-get install mysql-server mysql-client php5-mysql
 
-(cuando instala pide crear contrasenia, en lo posible dejar usuario: root, contrasenia: raspberry)
+(cuando instala pide crear contraseña, en lo posible dejar usuario: root, contraseña: raspberry)
 
 2. crear base de datos:
 
