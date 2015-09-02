@@ -28,4 +28,6 @@ temp1 FLOAT, temp2 FLOAT, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 
 //crea una tabla llamada temps TIENE QUE LLAMARSE ASI con dos variables float y la tercera variable es la hora en la que se modificaron por ultima vez
 
-SHOW TABLES //deberia mostrar la tabla creada si todo esta bien
+SHOW TABLES //deberia mostrar la tabla creada si todo esta bien.
+
+\q //salir de mysql
