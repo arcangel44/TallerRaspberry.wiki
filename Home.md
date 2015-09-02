@@ -31,3 +31,14 @@ temp1 FLOAT, temp2 FLOAT, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 SHOW TABLES //deberia mostrar la tabla creada si todo esta bien.
 
 \q //salir de mysql
+\q //salir de mysql
+
+3. python
+
+descargar el archivo prog1.py //Este es el programa que se va a correr para poder leer los GPIO, activar el led y decidir quién ganó. 
+
+conectar pines a la raspberry, gpio 4 a led+, gpio 14 a pulsador, gpio 15 a pulsador y otro pin a tierra.
+
+sudo python prog1.py // ejecutar el programa para probarlo. Este programa puede ser editado ¡Jueguen!
+
+//pide los nombres de los jugadores, se deben escribir entre comillas ahí deben ingresar el nombre con el que quieran jugar por ejemplo: “alguien”
